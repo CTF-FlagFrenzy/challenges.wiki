@@ -53,6 +53,7 @@ Here are the Forensics challenges:
 | Stealth_Invoice     | Medium     | 2     | 100% done    | [Kingdanxi](https://github.com/kingdanxi) | 21-6   |
 | Transmission Received | Hard       | 1     | 100% done    | [cupels](https://github.com/cupels) | 12     |
 | Phantom Frequency     | Medium     | 1     | 100% done    | [cupels](https://github.com/cupels) | 11     |
+| Capture_the_Bytes  | Hard       | 1     | Discontinued | [zVSciy](https://github.com/zVSciy) | X      |
 
 ## Steganography <a name="steganography"></a>
 
@@ -79,11 +80,3 @@ Here are the Blockchain challenges:
 | Challenge              | Difficulty | Flags | Status    | Authors                | Solves |
 | :--------------------- | :--------- | :---- | :-------- | :--------------------- | :----- |
 | Solana_Dumb_Contract | Expert     | 1     | 100% done | [zVSciy](https://github.com/zVSciy) | 2      |
-
-## Network/Forensics <a name="network-forensics"></a>
-
-Here are the Network/Forensics challenges:
-
-| Challenge           | Difficulty | Flags | Status       | Authors                | Solves |
-| :------------------ | :--------- | :---- | :----------- | :--------------------- | :----- |
-| Capture_the_Bytes  | Hard       | 1     | Discontinued | [zVSciy](https://github.com/zVSciy) | X      |
