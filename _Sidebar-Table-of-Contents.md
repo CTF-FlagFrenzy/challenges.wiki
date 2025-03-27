@@ -1,13 +1,12 @@
 ## Table of Contents
 
-* [Web-challenge](#web-challenge)
-* [Others](#others)
-* [Cryptography](#cryptography)
-* [Reversing](#reversing)
-* [Forensics](#forensics)
-* [Steganography](#steganography)
-* [OSINT](#osint)
-* [Reverse Engineering](#reverse-engineering)
-* [Blockchain](#blockchain)
-* [Network/Forensics](#network-forensics)
-* [Reverse Engineeting](#reverse-engineeting)
+* [01 | Web-challenge](#web-challenge)
+* [02 | Others](#others)
+* [03 | Cryptography](#cryptography)
+* [04 | Reverse Engineeting](#reverse-engineeting)
+* [05 | Forensics](#forensics)
+* [06 | Steganography](#steganography)
+* [07 | OSINT](#osint)
+* [08 | Reverse Engineering](#reverse-engineering)
+* [09 | Blockchain](#blockchain)
+
