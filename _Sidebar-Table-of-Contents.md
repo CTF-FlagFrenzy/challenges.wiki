@@ -1,5 +1,5 @@
 ## Table of Contents
-
+* [01 | CTF FlagFrenzy-Challenge-Guide ](https://github.com/CTF-FlagFrenzy/challenges/wiki/01-%7C-CTF%E2%80%90FlagFrenzy-Challenge-Guide)
 * [02 | Web-challenge](https://github.com/CTF-FlagFrenzy/challenges/wiki/02-%7C-Web%E2%80%90challenge)
 * [03 | Others](https://github.com/CTF-FlagFrenzy/challenges/wiki/03-%7C-Others)
 * [04 | Cryptography](https://github.com/CTF-FlagFrenzy/challenges/wiki/04-%7C-Cryptography)
