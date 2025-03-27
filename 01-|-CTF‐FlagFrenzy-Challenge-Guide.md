@@ -26,4 +26,4 @@
 | The_Neverending_Zip         | Easy       | Others              | 1     | 90% done     | [zVSciy](https://github.com/zVSciy)       | 7            |
 | Transmission Received       | Hard       | Forensics           | 1     | 100% done    | [cupels](https://github.com/cupels)       | 12           |
 | Phantom Frequency           | Medium     | Forensics           | 1     | 100% done    | [cupels](https://github.com/cupels)       | 11           |
-| PYCked Apart                | Easy       | Reverse Engineeting | 1     | 100% done    | [cupels](https://github.com/cupels)       | 18           |
+| PYCked Apart                | Easy       | Reverse Engineering | 1     | 100% done    | [cupels](https://github.com/cupels)       | 18           |
