@@ -30,13 +30,17 @@ Here are the Cryptography challenges:
 | Binary_Puzzeling    | Medium     | 1     | 100% done | [KaveXD](https://github.com/KaveXD) | 2      |
 | Checking_Encryption | Hard       | 1     | 100% done | [KaveXD](https://github.com/KaveXD) | 0      |
 
-## Reversing <a name="reversing"></a>
+## Reversing <a name="Reverse Engineering"></a>
 
 Here are the Reversing challenges:
 
 | Challenge           | Difficulty | Flags | Status       | Authors                | Solves |
 | :------------------ | :--------- | :---- | :----------- | :--------------------- | :----- |
 | Confused_Scripting  | Hard       | 1     | 100% done    | [KaveXD](https://github.com/KaveXD) | 15     |
+| Mental_Overflow  | Medium     | 1     | 95% done     | [zVSciy](https://github.com/zVSciy) | 11     |
+| Shell_Assembly   | Medium     | 1     | Discontinued | [KaveXD](https://github.com/KaveXD) | X      |
+| Corrupted_File   | Medium     | 1     | 100% done    | [KaveXD](https://github.com/KaveXD) | 2      |
+| PYCked Apart      | Easy       | 1     | 100% done    | [cupels](https://github.com/cupels) | 18     |
 
 ## Forensics <a name="forensics"></a>
 
@@ -67,17 +71,6 @@ Here are the OSINT challenges:
 | Profile_Prodigy                 | Easy       | 3     | 99% done  | [IlariaBrown](https://github.com/IlariaBrown) | 15         |
 | Time_Travelers_Hunt             | Medium     | 3     | 100% done | [IlariaBrown](https://github.com/IlariaBrown) | 14-5-5     |
 | Git_Secrets: Layers_of_Discovery | Easy       | 4     | 100% done | [IlariaBrown](https://github.com/IlariaBrown) | 12-7-7-7   |
-
-## Reverse Engineering <a name="reverse-engineering"></a>
-
-Here are the Reverse Engineering challenges:
-
-| Challenge        | Difficulty | Flags | Status       | Authors                | Solves |
-| :--------------- | :--------- | :---- | :----------- | :--------------------- | :----- |
-| Mental_Overflow  | Medium     | 1     | 95% done     | [zVSciy](https://github.com/zVSciy) | 11     |
-| Shell_Assembly   | Medium     | 1     | Discontinued | [KaveXD](https://github.com/KaveXD) | X      |
-| Corrupted_File   | Medium     | 1     | 100% done    | [KaveXD](https://github.com/KaveXD) | 2      |
-| PYCked Apart      | Easy       | 1     | 100% done    | [cupels](https://github.com/cupels) | 18     |
 
 ## Blockchain <a name="blockchain"></a>
 
