@@ -1,12 +1,11 @@
 ## Table of Contents
 
-* [01 | Web-challenge](Web-challenge)
-* [02 | Others](Others)
-* [03 | Cryptography](Cryptography)
-* [04 | Reverse Engineeting](Reverse-Engineeting)
-* [05 | Forensics](Forensics)
-* [06 | Steganography](Steganography)
-* [07 | OSINT](OSINT)
-* [08 | Reverse Engineering](Reverse-Engineering)
-* [09 | Blockchain](Blockchain)
+* [02 | Web-challenge](https://github.com/CTF-FlagFrenzy/challenges/wiki/01-%7C-Web%E2%80%90challenge)
+* [03 | Others](https://github.com/CTF-FlagFrenzy/challenges/wiki/02-%7C-Others)
+* [04 | Cryptography](https://github.com/CTF-FlagFrenzy/challenges/wiki/03-%7C-Cryptography)
+* [05 | Reverse Engineering](https://github.com/CTF-FlagFrenzy/challenges/wiki/08-%7C-Reverse-Engineering)
+* [06 | Forensics](https://github.com/CTF-FlagFrenzy/challenges/wiki/05-%7C-Forensics)
+* [07 | Steganography](https://github.com/CTF-FlagFrenzy/challenges/wiki/06-%7C-Steganography)
+* [08 | OSINT](https://github.com/CTF-FlagFrenzy/challenges/wiki/07-%7C-OSINT)
+* [09 | Blockchain](https://github.com/CTF-FlagFrenzy/challenges/wiki/09-%7C-Blockchain)
 
