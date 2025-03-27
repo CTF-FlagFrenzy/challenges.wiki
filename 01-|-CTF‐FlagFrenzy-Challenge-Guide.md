@@ -32,7 +32,7 @@ Here are the Cryptography challenges:
 
 ## Reversing <a name="Reverse Engineering"></a>
 
-Here are the Reversing challenges:
+Here are the Reverse Engineering challenges:
 
 | Challenge           | Difficulty | Flags | Status       | Authors                | Solves |
 | :------------------ | :--------- | :---- | :----------- | :--------------------- | :----- |
